@@ -16,6 +16,7 @@
   import Notes      from '$lib/tabs/Notes.svelte';
   import Console    from '$lib/tabs/Console.svelte';
   import Dictionary from '$lib/tabs/Dictionary.svelte';
+  import Search     from '$lib/tabs/Search.svelte';
   import Translator from '$lib/tabs/Translator.svelte';
   import ApiTester  from '$lib/tabs/ApiTester.svelte';
   import Database   from '$lib/tabs/Database.svelte';
@@ -31,7 +32,7 @@
   let apiKey = $derived(data.apiKey);
   let encryptedApiKey = $derived(data.encryptedApiKey);
 
-  type Tab = 'files' | 'generators' | 'downloader' | 'draw' | 'pdf' | 'film' | 'vector' | 'light' | 'effect' | 'design' | 'word' | 'deck' | 'grid' | 'sound' | 'stats' | 'editor' | 'vault' | 'notes' | 'console' | 'dictionary' | 'translator' | 'apitester' | 'database' | 'ai' | 'fx' | 'utility' | 'book';
+  type Tab = 'files' | 'generators' | 'downloader' | 'draw' | 'pdf' | 'film' | 'vector' | 'light' | 'effect' | 'design' | 'word' | 'deck' | 'grid' | 'sound' | 'stats' | 'editor' | 'vault' | 'notes' | 'console' | 'dictionary' | 'search' | 'translator' | 'apitester' | 'database' | 'ai' | 'fx' | 'utility' | 'book';
   let activeTab = $state<Tab>('files');
   let editorFile = $state<{ metaFileId: string; fileName: string } | null>(null);
   let filesRefreshNonce = $state(0);
@@ -226,6 +227,8 @@
         <Console {apiKey} />
       {:else if activeTab === 'dictionary'}
         <Dictionary />
+      {:else if activeTab === 'search'}
+        <Search />
       {:else if activeTab === 'translator'}
         <Translator />
       {:else if activeTab === 'apitester'}

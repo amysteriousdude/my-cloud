@@ -2,7 +2,7 @@
 <script lang="ts">
   import {
     IconFiles, IconSparkles, IconPencil, IconChartBar, IconNote, IconFileText, IconMovie, IconVector, IconWand, IconLayout, IconTypography, IconPresentation, IconGridDots, IconMusic,
-    IconLock, IconTerminal, IconBook, IconLanguage, IconApi,
+    IconLock, IconTerminal, IconBook, IconLanguage, IconApi, IconGlobe,
     IconSun, IconMoon, IconDeviceDesktop, IconLogout,
     IconDots, IconX, IconSettings,
     IconDatabase, IconBrain, IconHistory, IconPlus, IconTrash, IconPlayerStop, IconAdjustments,
@@ -11,7 +11,7 @@
   import CloudLogo from '$lib/components/icons/CloudLogo.svelte';
   import Avatar from '$lib/components/Avatar.svelte';
 
-  type Tab = 'files' | 'generators' | 'downloader' | 'draw' | 'pdf' | 'film' | 'vector' | 'light' | 'effect' | 'design' | 'word' | 'deck' | 'grid' | 'sound' | 'stats' | 'editor' | 'vault' | 'notes' | 'console' | 'dictionary' | 'translator' | 'apitester' | 'database' | 'ai' | 'fx' | 'utility' | 'book';
+  type Tab = 'files' | 'generators' | 'downloader' | 'draw' | 'pdf' | 'film' | 'vector' | 'light' | 'effect' | 'design' | 'word' | 'deck' | 'grid' | 'sound' | 'stats' | 'editor' | 'vault' | 'notes' | 'console' | 'dictionary' | 'search' | 'translator' | 'apitester' | 'database' | 'ai' | 'fx' | 'utility' | 'book';
 
   type BarButton = {
     icon: any;
@@ -110,6 +110,7 @@
     { id: 'vault',      icon: IconLock,        label: 'Vault' },
     { id: 'console',    icon: IconTerminal,    label: 'Console' },
     { id: 'dictionary', icon: IconBook,        label: 'Dictionary' },
+    { id: 'search',     icon: IconGlobe,       label: 'Search' },
     { id: 'translator', icon: IconLanguage,    label: 'Translator' },
     { id: 'apitester',  icon: IconApi,         label: 'API Tester' },
     { id: 'database',  icon: IconDatabase,    label: 'Databases' },

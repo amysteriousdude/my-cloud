@@ -22,6 +22,7 @@
     IconBook,
     IconLanguage,
     IconApi,
+    IconGlobe,
     IconApps,
     IconDatabase,
     IconBrain,
@@ -32,7 +33,7 @@
   import CloudLogo from '$lib/components/icons/CloudLogo.svelte';
   import Avatar from '$lib/components/Avatar.svelte';
 
-  type Tab = 'files' | 'generators' | 'downloader' | 'draw' | 'pdf' | 'film' | 'vector' | 'light' | 'effect' | 'design' | 'word' | 'deck' | 'grid' | 'sound' | 'stats' | 'editor' | 'vault' | 'notes' | 'console' | 'dictionary' | 'translator' | 'apitester' | 'database' | 'ai' | 'fx' | 'utility' | 'book';
+  type Tab = 'files' | 'generators' | 'downloader' | 'draw' | 'pdf' | 'film' | 'vector' | 'light' | 'effect' | 'design' | 'word' | 'deck' | 'grid' | 'sound' | 'stats' | 'editor' | 'vault' | 'notes' | 'console' | 'dictionary' | 'search' | 'translator' | 'apitester' | 'database' | 'ai' | 'fx' | 'utility' | 'book';
 
   let {
     user,
@@ -100,6 +101,7 @@
     { id: 'vault',      icon: IconLock,                label: 'Vault' },
     { id: 'console',   icon: IconTerminal,            label: 'Console' },
     { id: 'dictionary', icon: IconBook,              label: 'Dictionary' },
+    { id: 'search',     icon: IconGlobe,              label: 'Search' },
     { id: 'translator', icon: IconLanguage,           label: 'Translator' },
     { id: 'apitester', icon: IconApi,                 label: 'API Tester' },
     { id: 'database', icon: IconDatabase,            label: 'Databases' },
@@ -108,7 +110,7 @@
     { id: 'utility',  icon: IconSettings,          label: 'Utilities' },
     { id: 'book',     icon: IconBook,              label: 'Book' },
   ];
-  const secondaryIds: Tab[] = ['generators', 'downloader', 'console', 'dictionary', 'translator', 'apitester', 'database', 'ai', 'fx', 'utility', 'book'];
+  const secondaryIds: Tab[] = ['generators', 'downloader', 'console', 'dictionary', 'search', 'translator', 'apitester', 'database', 'ai', 'fx', 'utility', 'book'];
   const secondaryTabs = TABS.filter(t => secondaryIds.includes(t.id));
   const MOB_NAV_IDS: Tab[] = ['files', 'draw', 'stats', 'notes', 'vault'];
   const mobNavTabs = TABS.filter(t => MOB_NAV_IDS.includes(t.id));
