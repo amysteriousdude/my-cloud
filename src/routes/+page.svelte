@@ -228,7 +228,7 @@
       {:else if activeTab === 'dictionary'}
         <Dictionary />
       {:else if activeTab === 'search'}
-        <Search />
+        <Search bind:barConfig />
       {:else if activeTab === 'translator'}
         <Translator />
       {:else if activeTab === 'apitester'}
