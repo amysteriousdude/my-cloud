@@ -69,10 +69,8 @@
   function closeSettings() { showSettings = false; }
   function clearQuery() { query = ''; results = []; error = null; npt = null; searchTime = null; updateBarConfig(); }
 
-  $effect(() => {
-    const _ = query;
-    if (query.trim()) runSearch();
-  });
+  // No auto-search on every keystroke — search only runs on Enter / Search button
+  // / deliberate provider or mode change above.
 
   function updateBarConfig() {
     const providers = PROVIDERS.map(p => ({
